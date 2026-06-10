@@ -10,8 +10,8 @@ export const appAssets = {
   devBrand: 'https://lh3.googleusercontent.com/d/1czO2SWxIMEqVMKrwJnetuR_sOVV74bDt', // Contoh Icon User/Brand
   AppName: 'PT Pangan Emas Abadi',
   SubAppName: 'Business Portal',
-  Branch: 'Cabang Magelang',
-  Alamat: "Candimulyo Magelang",
+  Branch: 'Cabang Malang',
+  Alamat: "Malang",
   DisplayName: "Pangan Emas Abadi",
 
   Company: 'PT Pangan Emas Abadi',
