@@ -329,7 +329,7 @@ export const akunService = {
    * Autentikasi akun (Login).
    */
   async authenticate(kode_akses: string, password_plain: string): Promise<{ success: boolean; session?: IAkunSession; error?: string }> {
-    if (kode_akses === 'spadmin' && password_plain === 'PanmasCdm1') {
+    if (kode_akses === 'spadmin' && password_plain === 'PanmasMlg1') {
       const session: IAkunSession = {
         user_id: 'spadmin',
         username: 'SuperAdmin',
